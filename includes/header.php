@@ -1,4 +1,3 @@
-
 <header class="topbar">
 
     <div class="topbar-left">

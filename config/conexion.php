@@ -1,4 +1,3 @@
-
 <?php
 
 $entorno = getenv("APP_ENV") ?: "local";
