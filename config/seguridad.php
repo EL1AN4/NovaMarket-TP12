@@ -1,4 +1,3 @@
-
 <?php
 
 // Iniciar la sesión si todavía no está activa
