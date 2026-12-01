@@ -119,4 +119,10 @@
     <?php unset($_SESSION["notificacion_pendiente"]); ?>
 <?php endif; ?>
 
-<script src="/NovaMarket%20-%20TP9%20a%20TP12%20-%20Giron%20Eliana/assets/js/notificaciones.js" defer></script>
+<script>
+    window.NOVAMARKET_WEBSOCKET_URL = <?= json_encode(
+        getenv("WEBSOCKET_URL") ?: "ws://localhost:8080"
+    ) ?>;
+</script>
+
+<script src="assets/js/notificaciones.js" defer></script>

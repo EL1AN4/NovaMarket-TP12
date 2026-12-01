@@ -98,16 +98,19 @@ class ServidorNotificaciones implements MessageComponentInterface
     }
 }
 
+$puerto = (int) (getenv("PORT") ?: 8080);
+
 $servidor = IoServer::factory(
     new HttpServer(
         new WsServer(
             new ServidorNotificaciones($conexion)
         )
     ),
-    8080
+    $puerto,
+    "0.0.0.0"
 );
 
-echo "Servidor WebSocket iniciado en el puerto 8080...\n";
+echo "Servidor WebSocket iniciado en el puerto {$puerto}...\n";
 
 $servidor->run();
 

@@ -1,5 +1,6 @@
 
-const direccionWebSocket = "ws://localhost:8080";
+const direccionWebSocket =
+    window.NOVAMARKET_WEBSOCKET_URL || "ws://localhost:8080";
 
 let conexionWebSocket;
 let notificaciones = [];
